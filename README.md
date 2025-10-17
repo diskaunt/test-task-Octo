@@ -1,3 +1,4 @@
+# Михаил Брючко
 # My Webpack App
 
 This project is a simple JavaScript application that uses Webpack for module bundling.
