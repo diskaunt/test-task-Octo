@@ -1,0 +1,320 @@
+:root {
+	--width-base: 320px;
+	--gap: 50px;
+	--padding: 0 15px;
+	--width-content: 290px;
+	--font-family-base: 'Noto Sans', sans-serif;
+
+	/* button */
+	--padding-button: 8px 28px;
+	--text-size-button: 12px;
+	--text-leading-button: 18px;
+	--text-tracking-button: 0.8px;
+
+	/* header */
+	--height-header: 274px;
+	--margin-bottom-header-title: 5px;
+	--header-text-size: 46px;
+	--header-text-leading: 48px;
+	--header-text-tracking: 1px;
+	--header-text-weight: 700;
+	--width-header-title: var(--width-content);
+
+	/* card */
+	--top-card-tags: 0;
+	--width-card: 290px;
+	--height-card: 448px;
+	--padding-card: 16px;
+	--height-card-img: 140px;
+	--margin-bottom-card-img: 12px;
+
+	/* card person */
+	--text-size-card-person: 12px;
+	--text-leading-card-person: 18px;
+	--text-tracking-card-person: 0.8px;
+	--text-weight-card-person: 400;
+
+	/* card title */
+	--line-clamp-title: 4;
+	--text-size-card-title: 18px;
+	--text-leading-card-title: 26px;
+	--text-tracking-card-title: 1px;
+	--text-weight-card-title: 400;
+	--margin-bottom-card-title: 10px;
+
+	/* card decr */
+	--line-clamp-descr: 3;
+	--text-size-card-desc: 14px;
+	--text-leading-card-desc: 22px;
+	--text-tracking-card-desc: 0.6px;
+	--text-weight-card-desc: 400;
+	--margin-bottom-card-desc: 20px;
+
+	/* card tags*/
+	--padding-card-tags: 5px 14px 7px;
+	--text-size-card-tags: 12px;
+	--text-leading-card-tags: 20px;
+	--text-tracking-card-tags: 1px;
+
+	/* help */
+	--padding-help: 50px 15px;
+	--width-help-content: 290px;
+	--width-help-img-wrapper: var(--width-help-content);
+	--direction-help-content: column;
+
+	/* help title */
+	--margin-bottom-title-help: 14px;
+	--align-help: center;
+
+	/* help desc */
+	--text-size-help-desc: 18px;
+	--text-leading-help-desc: 26px;
+	--text-tracking-help-desc: 1px;
+	--margin-bottom-help-desc: 30px;
+
+	/* help button */
+	--direction-help-buttons: column;
+	--width-help-button: 100%;
+	--margin-bottom-help-buttons: 30px;
+	--padding-help-button: var(--padding-button);
+
+	/* help img */
+	--height-help-img-wrapper: 146px;
+	--width-help-img: var(--width-help-content);
+	--height-help-img: 432px;
+	--position-help-img: 0 -21.65px;
+	--margin-help-img: auto;
+
+	/* slider */
+	--width-slider-buttons: 40px;
+	--justigy-slider-button: center;
+	--margin-bottom-slider-content: 20px;
+	--margin-slider-buttons: auto;
+	--padding-slider-button: 9px;
+	--width-slider-button-img: 11px;
+
+	/* colors */
+	--color-base-white: #FFF;
+	--color-base-black: #010101;
+	--color-blue-100: #00B6DD;
+	--color-blue-200: #081580;
+	--color-border: #D3D8E4;
+}
+
+@media (min-width: 576px) {
+	:root {
+		--width-base: 576px;
+		--width-content: 546px;
+
+		/* header */
+		--width-header-title: 450px;
+		--height-header: 236px;
+		--margin-bottom-header-title: 20px;
+
+		/* card */
+		--width-card: 258px;
+
+		/* help */
+		--width-help-content: 450px;
+		--padding-help: 60px 63px;
+		--direction-help-buttons: row;
+		--width-help-button: max-content;
+		--height-help-img-wrapper: 275px;
+		--width-help-img: var(--width-help-content);
+		--margin-bottom-help-buttons: 40px;
+		--position-help-img: 0 -33px;
+
+		/* slider */
+		--justigy-slider-button: start;
+		--margin-slider-buttons: var(--padding);
+	}
+
+	.card:nth-child(3),
+	.card:nth-child(4) {
+		display: flex;
+	}
+}
+
+@media (min-width: 768px) {
+	:root {
+		--width-base: 770px;
+		--width-content: 720px;
+		--padding: 0 24px;
+		--gap: 60px;
+
+		/* header */
+		--height-header: 276px;
+		--width-header-title: 470px;
+		--position-help-img: 0 -43px;
+
+		/* card */
+		--width-card: 345px;
+		--height-card: 440px;
+		--padding-card: 28px;
+		--height-card-img: 150px;
+		--line-clamp-title: 2;
+		--line-clamp-descr: 3;
+		--margin-bottom-card-img: 18px;
+		--margin-bottom-card-title: 12px;
+		--margin-bottom-card-desc: 26px;
+		--top-card-tags: 12px;
+
+		/* help */
+		--width-help-content: 596px;
+		--width-help-img: var(--width-help-content);
+		--padding-help: 70px 86px;
+		--height-help-img-wrapper: 364px;
+
+		/* slider */
+		--margin-bottom-slider-content: 30px;
+		--width-slider-button-img: 13px;
+		--padding-slider-button: 12.5px;
+	}
+}
+
+@media (min-width: 992px) {
+	:root {
+		--width-base: 992px;
+		--width-content: 940px;
+		--padding: 0 26px;
+		--gap: 80px;
+
+		/* button */
+		--padding-button: 9px 35px 11px;
+		--text-size-button: 13px;
+		--text-leading-button: 20px;
+
+		/* header */
+		--height-header: 340px;
+		--header-text-size: 54px;
+		--header-text-leading: 60px;
+		--header-text-tracking: 1.2px;
+		--width-header-title: 617px;
+
+		/* card */
+		--width-card: 455px;
+		--height-card: 470px;
+		--padding-card: 30px;
+		--height-card-img: 170px;
+		--margin-bottom-card-img: 20px;
+
+		/* card person */
+		--text-size-card-person: 13px;
+		--text-leading-card-person: 20px;
+
+		/* card title */
+		--text-size-card-title: 20px;
+		--text-leading-card-title: 28px;
+		--text-tracking-card-title: 1.2px;
+		--margin-bottom-card-title: 16px;
+
+		/* card decr */
+		--line-clamp-descr: 2;
+		--text-size-card-desc: 16px;
+		--text-leading-card-desc: 26px;
+		--text-tracking-card-desc: 0.8px;
+		--margin-bottom-card-desc: 30px;
+
+		/* card tags*/
+		--padding-card-tags: 6px 15px 8px;
+		--text-size-card-tags: 13px;
+		--text-leading-card-tags: 22px;
+		--text-tracking-card-tags: 1.2px;
+
+		/* help */
+		--padding-help: 80px 26px;
+		--width-help-content: 455px;
+		--direction-help-content: row;
+		--margin-top-help-content: 10px;
+		--width-help-content-wrapper: var(--width-content);
+
+		/* help title */
+		--margin-bottom-title-help: 20px;
+		--align-help: start;
+
+		/* help desc */
+		--text-size-help-desc: 20px;
+		--text-leading-help-desc: 28px;
+		--text-tracking-help-desc: 1.2px;
+		--margin-bottom-help-desc: 30px;
+
+		/* help button */
+		--direction-help-buttons: row;
+		--width-help-button: max-content;
+		--margin-bottom-help-buttons: 0;
+		--padding-help-button: 9px 30px 11px;
+
+		/* help img */
+		--height-help-img-wrapper: 332px;
+		--width-help-img: 784px;
+		--height-help-img: 1102px;
+		--position-help-img: -5px -49px;
+		--margin-help-img: 0 0 0 auto;
+
+		/* slider */
+		--margin-bottom-slider-content: 40px;
+	}
+}
+
+@media (min-width: 1200px) {
+	:root {
+		--width-base: 1200px;
+		--width-content: 1140px;
+		--padding: 0 30px;
+		--gap: 100px;
+
+		/* header */
+		--height-header: 396px;
+		--header-text-size: 62px;
+		--header-text-leading: 68px;
+		--header-text-tracking: 1.4px;
+		--width-header-title: 750px;
+
+		/* card */
+		--width-card: 360px;
+		--height-card: 500px;
+		--text-size-card-title: 22px;
+		--text-leading-card-title: 30px;
+		--line-clamp-descr: 3;
+
+		/* help */
+		--padding-help: 100px 30px;
+		--width-help-content: 555px;
+
+		/* help title */
+		--margin-bottom-title-help: 22px;
+
+		/* help desc */
+		--text-size-help-desc: 22px;
+		--text-leading-help-desc: 30px;
+		--margin-bottom-help-desc: 40px;
+
+		/* help button */
+		--padding-help-button: var(--padding-button);
+
+		/* help img */
+		--margin-top-help-content: 0;
+		--width-help-img-wrapper: 458px;
+		--height-help-img-wrapper: 380px;
+		--width-help-img: 704px;
+		--height-help-img: 1125px;
+		--position-help-img: -2px -60px;
+	}
+
+	.card:nth-child(n) {
+		display: flex;
+	}
+
+	/* в общем и целом решение так себе, но тут лицо поднимать специфичность, либо писать !important */
+	.cards .card:nth-child(5) {
+		order: 1 !important;
+	}
+
+	/* .slider .card:nth-child(7n + 5) {
+		order: 1 !important;
+	} */
+
+	.card:nth-child(4) {
+		display: none;
+	}
+}

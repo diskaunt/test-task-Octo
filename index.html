@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>тестовое задание Octo</title>
+  </head>
+  <body>
+    <div class="content">
+      <header class="header">
+        <h1 class="title header__title">Solutions for people like you</h1>
+      </header>
+      <main class="main">
+        <section id="cards" class="cards">
+          <!-- сюда вставляется контент через js -->
+        </section>
+        <section class="help">
+          <div class="help__content_wrapper">
+            <div class="help__content">
+              <h1 class="title help__title">Solutions for people like you</h1>
+              <p class="help__desc">
+                How can we&nbsp;help your technology and services business
+                develop a&nbsp;revenue engine based&nbsp;on Hubspot?
+              </p>
+              <div class="help__buttons">
+                <button class="button help__button">Call to&nbsp;action</button>
+                <button class="button help__button">Call to&nbsp;action</button>
+              </div>
+            </div>
+            <div class="help__img_wrapper">
+              <img src="/" alt="" class="help__img" />
+            </div>
+          </div>
+        </section>
+        <section class="slider">
+          <div class="slider__content_wrapper">
+            <div id="slider" class="slider__content">
+              <!-- сюда вставляется контент через js -->
+            </div>
+          </div>
+          <div class="slider__buttons">
+            <button
+              aria-label="prev button"
+              id="prev__button"
+              class="slider__button"
+            >
+              <img src="/" alt="prev arrow" />
+            </button>
+            <button
+              aria-label="next button"
+              id="next__button"
+              class="slider__button"
+            >
+              <img src="/" alt="next arrow" />
+            </button>
+          </div>
+        </section>
+        <!-- темплейт для хранения повторяющейся карточки карточки -->
+        <template id="cardTemplate">
+          <div class="card">
+            <source srcset="/" type="image/webp" />
+            <img src="/" alt="some description" class="card__img" />
+            <p class="card__person"></p>
+            <h3 class="card__title"></h3>
+            <p class="card__desc"></p>
+            <button class="button card__button">Call to&nbsp;action</button>
+            <div class="card__tags">
+              <p class="card__tags-text"></p>
+            </div>
+          </div>
+        </template>
+      </main>
+      <footer></footer>
+    </div>
+  </body>
+</html>
